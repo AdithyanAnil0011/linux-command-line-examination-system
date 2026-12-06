@@ -108,7 +108,7 @@ User credentials, examination results and activity logs are generated or maintai
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/linux-command-line-examination-system.git
+git clone https://github.com/AdithyanAnil0011/linux-command-line-examination-system.git
 
 cd linux-command-line-examination-system
 ```
