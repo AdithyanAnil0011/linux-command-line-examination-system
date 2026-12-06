@@ -1,0 +1,5 @@
+1,Which command displays the current directory?,ls,pwd,cd,mkdir,B
+2,Which command changes file permissions?,chmod,chown,grep,cat,A
+3,Which command search for a text pattern?,mkdir,touch,grep,pwd,C
+4,Which command displays running processes?,cd,rm,echo,ps,D
+5,Which command creates an empty file?,touch,ls,cut,sort,A

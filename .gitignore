@@ -1,0 +1,17 @@
+# Private user data
+database/users.csv
+database/results.csv
+
+# Application logs
+logs/*.log
+
+# Backup files
+*.bak
+
+# Temporary files
+*.tmp
+*~
+
+# Experimental scripts
+countdown_test.sh
+cursor_test.sh
